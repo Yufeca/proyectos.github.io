@@ -1,6 +1,8 @@
 {
   "name": "cart-service",
   "version": "1.0.0",
-  "scripts": { "start": "node src/index.js" },
+  "description": "Microservicio REST para administrar carritos de compra",
+  "main": "src/index.js",
+  "scripts": { "start": "node src/index.js", "test": "node --test" },
   "dependencies": { "cors": "^2.8.5", "express": "^4.21.2" }
 }
