@@ -6,7 +6,9 @@ async function loadProducts() {
   try {
     const response = await fetch('http://localhost:3000/api/catalog');
     if (!response.ok) throw new Error('No disponible');
-    const products = await response.json();
+    const payload = await response.json();
+    const products = Array.isArray(payload) ? payload : payload.items;
+    if (!Array.isArray(products)) throw new Error('Respuesta inválida del catálogo');
     productsContainer.innerHTML = products.map(product => `
       <article class="card">
         <div class="emoji">${product.image}</div>

@@ -1,6 +1,14 @@
 {
   "name": "catalog-service",
   "version": "1.0.0",
-  "scripts": { "start": "node src/index.js" },
-  "dependencies": { "cors": "^2.8.5", "express": "^4.21.2" }
+  "description": "Microservicio REST para administrar y consultar el catálogo de productos",
+  "main": "src/index.js",
+  "scripts": {
+    "start": "node src/index.js",
+    "test": "node --test"
+  },
+  "dependencies": {
+    "cors": "^2.8.5",
+    "express": "^4.21.2"
+  }
 }
