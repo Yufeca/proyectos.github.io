@@ -1,0 +1,8 @@
+{
+  "name": "tienda-online",
+  "private": true,
+  "workspaces": [
+    "gateway",
+    "services/*"
+  ]
+}

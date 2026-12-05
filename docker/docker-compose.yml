@@ -1,0 +1,39 @@
+services:
+  gateway:
+    build: ../gateway
+    ports:
+      - "3000:3000"
+    environment:
+      CATALOG_URL: http://catalog-service:3001
+      CART_URL: http://cart-service:3002
+      ORDER_URL: http://order-service:3003
+      USER_URL: http://user-service:3004
+      PAYMENT_URL: http://payment-service:3005
+    depends_on:
+      - catalog-service
+      - cart-service
+      - order-service
+      - user-service
+      - payment-service
+
+  catalog-service:
+    build: ../services/catalog-service
+
+  cart-service:
+    build: ../services/cart-service
+
+  order-service:
+    build: ../services/order-service
+
+  user-service:
+    build: ../services/user-service
+
+  payment-service:
+    build: ../services/payment-service
+
+  frontend:
+    image: nginx:alpine
+    ports:
+      - "8080:80"
+    volumes:
+      - ../frontend:/usr/local/nginx/html:ro
