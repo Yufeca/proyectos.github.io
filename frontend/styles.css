@@ -1,0 +1,9 @@
+* { box-sizing: border-box; }
+body { margin: 0; font-family: system-ui, sans-serif; background: #f4f6f8; color: #222; }
+header { display: flex; justify-content: space-between; align-items: center; padding: 1rem 5%; background: #182235; color: white; }
+.grid { display: grid; grid-template-columns: repeat(auto-fit, minmax(220px, 1fr)); gap: 1.25rem; padding: 2rem 5%; }
+.card { background: white; border-radius: 12px; padding: 1.25rem; text-align: center; box-shadow: 0 4px 16px #0001; }
+.emoji { font-size: 4rem; }
+.price { font-weight: bold; color: #0b7a53; }
+button { border: 0; border-radius: 8px; padding: .75rem 1rem; background: #0b7a53; color: white; cursor: pointer; }
+button:hover { background: #086743; }
